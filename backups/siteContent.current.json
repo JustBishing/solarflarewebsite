@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-29T21:32:42.894Z",
+  "exportedAt": "2026-12-06T21:36:05.468Z",
   "source": "siteContent/current",
   "content": {
     "theme": {
@@ -248,34 +248,34 @@
         "title": "Meet the squad",
         "members": [
           {
-            "role": "Captain & Founder",
-            "photo": "members/Tristan.webp",
             "name": "Tristan",
-            "bio": "Tristan is a Junior at Edgemont Jr./Sr. High School, who leads CAD, hardware, and outreach, while also helping with programming. He is also our main driver."
+            "role": "Captain & Founder",
+            "bio": "Tristan is a Junior at Edgemont Jr./Sr. High School, who leads CAD, hardware, and outreach, while also helping with programming. He is also our main driver.",
+            "photo": "members/Tristan.webp"
           },
           {
             "bio": "Arick brings three years of Python and Java experience to Solar Flare and focuses on auto and teleop software. He is also our secondary driver.",
-            "role": "Primary software dev",
             "name": "Arick",
+            "role": "Primary software dev",
             "photo": "members/Arick.webp"
           },
           {
             "bio": "Arjun Khanna does most of the robot assembly and wiring on the team.",
-            "photo": "members/Arjun Khanna.webp",
+            "name": "Arjun",
             "role": "Hardware",
-            "name": "Arjun"
+            "photo": "members/Arjun Khanna.webp"
           },
           {
             "role": "Computer vision",
-            "name": "Dani",
             "photo": "members/Dani.webp",
-            "bio": "Dani is a dedicated 11h grader focused on developing computer vision models for object tracking and Apriltag-based localization."
+            "bio": "Dani is a dedicated 11h grader focused on developing computer vision models for object tracking and Apriltag-based localization.",
+            "name": "Dani"
           },
           {
             "bio": "Ryan helps with robot assembly and wiring, as well as operating our CNC router to cut wood and aluminum parts.",
-            "photo": "members/Ryan.webp",
             "name": "Ryan",
-            "role": "Hardware & manufacturing"
+            "role": "Hardware & manufacturing",
+            "photo": "members/Ryan.webp"
           },
           {
             "bio": "Rishi leads our team's fundraising as well as organizing outreach initiatives throughout our community.",
@@ -284,16 +284,16 @@
             "photo": "members/Rishi.webp"
           },
           {
-            "bio": "Christian is a sophmore solar flare rookie who mainly focuses on mechanics and outreach for the team.",
-            "role": "Hardware & Outreach",
             "name": "Christian",
-            "photo": "https://i.ibb.co/VWzY7jty/Christianpfp.webp"
+            "photo": "https://i.ibb.co/VWzY7jty/Christianpfp.webp",
+            "role": "Hardware & Outreach",
+            "bio": "Christian is a sophmore solar flare rookie who mainly focuses on mechanics and outreach for the team."
           },
           {
-            "role": "secondary Software dev",
             "name": "Urijah",
             "bio": "Urijah is a junior at Edgemont HS who joined the team at the end of Decode, and primarly focuses on software.",
-            "photo": "https://i.ibb.co/ymBwBG5Y/Urijah-Dalachpfp.jpg"
+            "photo": "https://i.ibb.co/ymBwBG5Y/Urijah-Dalachpfp.jpg",
+            "role": "Software developer"
           }
         ]
       }
